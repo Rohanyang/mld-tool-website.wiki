@@ -111,5 +111,4 @@ This wiki is designed to grow together with the website and related internal too
 
 This wiki is a living document.
 <img width="2999" height="1726" alt="image" src="https://github.com/user-attachments/assets/7186ae53-8807-4b17-b720-28d6f9517c1f" />
-![alt](url)
 
